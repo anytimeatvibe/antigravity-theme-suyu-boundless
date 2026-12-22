@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- SuYu Boundless v1.0 — Full-Width Boundless Nocturnal Candlelit Desk-Lamp Stage -->
+    <linearGradient id="nCarveL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1" />
+      <stop offset="18%" stop-color="#000000" stop-opacity="0.78" />
+      <stop offset="42%" stop-color="#000000" stop-opacity="0.42" />
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="88%" stop-color="#000000" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nCarveR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="12%" stop-color="#000000" stop-opacity="0.02" />
+      <stop offset="32%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="58%" stop-color="#000000" stop-opacity="0.42" />
+      <stop offset="82%" stop-color="#000000" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="1" />
+    </linearGradient>
+    <mask id="nightWellMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF" />
+      <rect x="0" y="0" width="34" height="100%" fill="url(#nCarveL)" />
+      <svg x="100%" y="0" width="34" height="100%" overflow="visible">
+        <rect x="-34" y="0" width="34" height="100%" fill="url(#nCarveR)" />
+      </svg>
+    </mask>
+
+    <!-- 7-Stop Gaussian Bell Horizontal Candlelight Diffusion -->
+    <linearGradient id="nightWellH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1B1F24" stop-opacity="0.40" />
+      <stop offset="14%" stop-color="#21201D" stop-opacity="0.45" />
+      <stop offset="28%" stop-color="#27221D" stop-opacity="0.51" />
+      <stop offset="50%" stop-color="#2B251E" stop-opacity="0.56" />
+      <stop offset="72%" stop-color="#27221D" stop-opacity="0.51" />
+      <stop offset="86%" stop-color="#21201D" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1B1F24" stop-opacity="0.40" />
+    </linearGradient>
+
+    <linearGradient id="deskLampVertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1116" stop-opacity="0.11" />
+      <stop offset="26%" stop-color="#3B2E20" stop-opacity="0.08" />
+      <stop offset="56%" stop-color="#2F261D" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0B0E13" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="candleWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2D4A6" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#F2D4A6" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nTopChromeDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05070B" stop-opacity="0.20" />
+      <stop offset="45%" stop-color="#05070B" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#05070B" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="nightComposerCradle" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#05070A" stop-opacity="0.17" />
+      <stop offset="52%" stop-color="#05070A" stop-opacity="0.075" />
+      <stop offset="84%" stop-color="#05070A" stop-opacity="0.018" />
+      <stop offset="100%" stop-color="#05070A" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Symmetric Center-Gold to Bilateral-Sapphire Prism Horizon -->
+    <linearGradient id="nightPrism" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7AA3F0" stop-opacity="0" />
+      <stop offset="22%" stop-color="#7AA3F0" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#E8AF74" stop-opacity="0.30" />
+      <stop offset="78%" stop-color="#7AA3F0" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#7AA3F0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-Width Boundless 7-Stop Gaussian Candlelit Pool (zero hard side border; wide tables glide smoothly) -->
+  <g mask="url(#nightWellMask)">
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#nightWellH)" />
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#deskLampVertical)" />
+    <rect x="0" y="0" width="100%" height="28" fill="url(#candleWash)" />
+    <rect x="0" y="0" width="100%" height="10" fill="url(#nTopChromeDrop)" />
+    <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+      <ellipse cx="50%" cy="-46" rx="46%" ry="54" fill="url(#nightComposerCradle)" />
+    </svg>
+  </g>
+
+  <rect x="25%" y="0.5" width="50%" height="1.05" fill="url(#nightPrism)" />
+</svg>

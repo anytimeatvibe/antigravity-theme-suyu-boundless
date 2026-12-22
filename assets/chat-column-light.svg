@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- SuYu Boundless v1.0 — Full-Width Boundless Soft-Feathered Mutton-Fat Jade Reading Stage -->
+    <linearGradient id="carveL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1" />
+      <stop offset="18%" stop-color="#000000" stop-opacity="0.78" />
+      <stop offset="42%" stop-color="#000000" stop-opacity="0.42" />
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="88%" stop-color="#000000" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="carveR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="12%" stop-color="#000000" stop-opacity="0.02" />
+      <stop offset="32%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="58%" stop-color="#000000" stop-opacity="0.42" />
+      <stop offset="82%" stop-color="#000000" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="1" />
+    </linearGradient>
+    <mask id="wellMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#FFFFFF" />
+      <rect x="0" y="0" width="30" height="100%" fill="url(#carveL)" />
+      <svg x="100%" y="0" width="30" height="100%" overflow="visible">
+        <rect x="-30" y="0" width="30" height="100%" fill="url(#carveR)" />
+      </svg>
+    </mask>
+
+    <!-- 315° Vertical Light Attenuation + Gentle Horizontal Jade Translucent Arc -->
+    <linearGradient id="wellBodyVertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA" stop-opacity="0.62" />
+      <stop offset="14%" stop-color="#F6F2EA" stop-opacity="0.66" />
+      <stop offset="60%" stop-color="#F5F1E8" stop-opacity="0.60" />
+      <stop offset="100%" stop-color="#F4EFE5" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="wellArcH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F6F2EA" stop-opacity="0" />
+      <stop offset="22%" stop-color="#F6F2EA" stop-opacity="0.10" />
+      <stop offset="50%" stop-color="#F6F2EA" stop-opacity="0.16" />
+      <stop offset="78%" stop-color="#F6F2EA" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#F6F2EA" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="topCatchlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topChromeDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A3B28" stop-opacity="0.036" />
+      <stop offset="45%" stop-color="#4A3B28" stop-opacity="0.012" />
+      <stop offset="100%" stop-color="#4A3B28" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="composerCradle" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#4A3B28" stop-opacity="0.048" />
+      <stop offset="52%" stop-color="#4A3B28" stop-opacity="0.020" />
+      <stop offset="84%" stop-color="#4A3B28" stop-opacity="0.005" />
+      <stop offset="100%" stop-color="#4A3B28" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="prismHorizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#244EA8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#244EA8" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#6A58A6" stop-opacity="0.20" />
+      <stop offset="72%" stop-color="#C88238" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#C88238" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-Width Boundless Mutton-Fat Jade Reading Stage (zero hard side border; wide tables glide smoothly) -->
+  <g mask="url(#wellMask)">
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#wellBodyVertical)" />
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#wellArcH)" />
+    <rect x="0" y="0" width="100%" height="28" fill="url(#topCatchlight)" />
+    <rect x="0" y="0" width="100%" height="10" fill="url(#topChromeDrop)" />
+    <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+      <ellipse cx="50%" cy="-46" rx="46%" ry="54" fill="url(#composerCradle)" />
+    </svg>
+  </g>
+
+  <rect x="25%" y="0.5" width="50%" height="1.1" fill="url(#prismHorizon)" />
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "suyu-boundless",
+  "displayName": "SuYu Boundless · 素玉无界",
+  "description": "Minimalist 60:30:10 eye-care theme for Antigravity: sculpted mutton-fat jade Day (#ECE6DA) and moonlit-ink × candlelit-jade Night (#161B22), 2.0x isotropic velvet paper tactility, single-layer borderless elevation, Swiss 3-tier syntax with liberated iris-cobalt keywords, and breathing wet-watercolor Home.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "预览 SuYu Boundless · 素玉无界 的昼夜双模与无框悬浮输入区",
+    "查看 SuYu Boundless · 素玉无界 的 60:30:10 护眼色值表与设计说明",
+    "基于《素玉无界》生成 16:9 展示海报与中英双语发布文案"
+  ]
+}

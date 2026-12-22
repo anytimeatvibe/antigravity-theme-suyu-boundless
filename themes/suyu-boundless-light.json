@@ -1,0 +1,69 @@
+{
+  // SuYu Boundless · 素玉无界 (v1.0) — Light Mode (昼 · 素玉羊脂)
+  "id": "suyu-boundless-light",
+  "label": "SuYu Boundless · 素玉无界",
+  "mode": "light",
+  "seeds": {
+    // Core 5 seeds (strictly opaque 6-digit hex)
+    "background": "#ECE6DA",
+    "foreground": "#322D26",
+    "primary": "#2650A4",
+    "primaryForeground": "#FAF9F5",
+    "codeForeground": "#8E4316",
+
+    // Extra surface & semantic seeds (single-layer borderless elevation)
+    "sidebar": "#E4DCCD",
+    "card": "#FBF8F1",
+    "homeGlow": "#2650A405",
+    "border": "#3A302410",
+    "cardBorder": "#4A3B280C",
+    "link": "#1F54B0",
+    "success": "#296B3C",
+    "warning": "#8A5E08",
+    "error": "#B0322E",
+
+    // Strong contrast dual-track (zero pure-#FFFFFF glare)
+    "sidebarStrong": "#DAD1C2",
+    "cardStrong": "#FCFBF7",
+    "borderStrong": "#3A302422",
+    "cardBorderStrong": "#4A3B2818"
+  },
+  "syntax": {
+    // Swiss 3-Tier Editorial Chroma Hierarchy (all 18 Prism tokens decoupled)
+    "comment": "#70685B",
+    "punctuation": "#7E7568",
+    "property": "#58432E",
+    "deleted": "#B0322E",
+    "inserted": "#217540",
+    "tag": "#573D9C",
+    "constant": "#96345E",
+    "number": "#96345E",
+    "string": "#2D693E",
+    "attrName": "#824B18",
+    "builtin": "#5F4688",
+    "operator": "#545A66",
+    "variable": "#322D26",
+    "attrValue": "#2D693E",
+    "keyword": "#244EA8",
+    "function": "#A04008",
+    "className": "#743C94",
+    "regex": "#80408C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.png",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

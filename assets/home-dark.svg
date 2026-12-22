@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes nightCausticA {
+      0%, 100% { opacity: 0.78; transform: translate3d(0px, 0px, 0px) scale(1); }
+      50% { opacity: 1; transform: translate3d(-14px, 8px, 0px) scale(1.024); }
+    }
+    @keyframes nightCausticB {
+      0%, 100% { opacity: 0.94; transform: translate3d(0px, 0px, 0px) scale(1.014); }
+      50% { opacity: 0.72; transform: translate3d(12px, -7px, 0px) scale(0.99); }
+    }
+    @keyframes nightGlintFlow {
+      0%, 100% { opacity: 0.58; transform: translate3d(-10px, 5px, 0px) scale(0.985); }
+      50% { opacity: 0.96; transform: translate3d(14px, -6px, 0px) scale(1.025); }
+    }
+    /* Triple coprime breathing caustics (23s x 31s x 37s) */
+    .ncaustic-a {
+      transform-origin: 58% 26%;
+      will-change: transform, opacity;
+      animation: nightCausticA 23s ease-in-out infinite;
+    }
+    .ncaustic-b {
+      transform-origin: 48% 36%;
+      will-change: transform, opacity;
+      animation: nightCausticB 31s ease-in-out -9s infinite;
+    }
+    .ncaustic-c {
+      transform-origin: 54% 28%;
+      will-change: transform, opacity;
+      animation: nightGlintFlow 37s ease-in-out -17s infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ncaustic-a, .ncaustic-b, .ncaustic-c { animation: none; will-change: auto; opacity: 0.88; transform: none; }
+    }
+  </style>
+  <defs>
+    <!-- SuYu Boundless v1.0 — Nocturnal Moonlit Ink x Candlelit Watercolor Home -->
+    <linearGradient id="nightBase" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#191F27" />
+      <stop offset="52%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#13171D" />
+    </linearGradient>
+
+    <linearGradient id="nSeamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="10%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="16%" stop-color="#FFFFFF" stop-opacity="0.11" />
+      <stop offset="24%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="33%" stop-color="#FFFFFF" stop-opacity="0.78" />
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+    <mask id="nLeftGuard">
+      <rect width="1600" height="1000" fill="url(#nSeamGrad)" />
+    </mask>
+
+    <!-- Dual-Scale Organic Fluid + Paper-Fiber Capillary Wet-Edge Watercolor Filter -->
+    <filter id="nWetWatercolor" filterUnits="userSpaceOnUse" x="-220" y="-220" width="2040" height="1440" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0038 0.0062" numOctaves="3" seed="29" result="macroFlow" />
+      <feDisplacementMap in="SourceGraphic" in2="macroFlow" scale="76" xChannelSelector="R" yChannelSelector="G" result="macroWarped" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.014 0.018" numOctaves="2" seed="53" result="capillary" />
+      <feDisplacementMap in="macroWarped" in2="capillary" scale="18" xChannelSelector="R" yChannelSelector="G" result="wetEdge" />
+      <feGaussianBlur in="wetEdge" stdDeviation="22" />
+    </filter>
+
+    <!-- Fused Single-Pass Monochrome 2.0x Nocturnal Velvet Grain (centered at 0.50 neutral for soft-light) -->
+    <filter id="nVelvetGrain" filterUnits="userSpaceOnUse" x="0" y="0" width="1600" height="1000" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="2" stitchTiles="stitch" seed="31" result="n" />
+      <feColorMatrix type="matrix" in="n"
+        values="0.58 0 0 0 0.21
+                0.57 0 0 0 0.215
+                0.54 0 0 0 0.23
+                0    0 0 0 1" />
+    </filter>
+
+    <!-- Short-wave 450nm Blue Clamped (B <= 242) -->
+    <radialGradient id="moonSapphire" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6C9DF0" stop-opacity="0.48" />
+      <stop offset="46%" stop-color="#5685DA" stop-opacity="0.24" />
+      <stop offset="80%" stop-color="#456EBC" stop-opacity="0.068" />
+      <stop offset="100%" stop-color="#6C9DF0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="moonAmethyst" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B688EE" stop-opacity="0.27" />
+      <stop offset="56%" stop-color="#9B72D0" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#B688EE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="candleJade" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ECAA60" stop-opacity="0.37" />
+      <stop offset="52%" stop-color="#D69552" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#ECAA60" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nightRift" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#161B22" stop-opacity="0.56" />
+      <stop offset="56%" stop-color="#161B22" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nBreathBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7AA3F0" stop-opacity="0.19" />
+      <stop offset="58%" stop-color="#5E88D8" stop-opacity="0.065" />
+      <stop offset="100%" stop-color="#7AA3F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nBreathCandle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EAB274" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#D89D5E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#EAB274" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nCausticGlint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2D7B0" stop-opacity="0.14" />
+      <stop offset="52%" stop-color="#8AB0EA" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#F2D7B0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#nightBase)" />
+
+  <g mask="url(#nLeftGuard)">
+    <g filter="url(#nWetWatercolor)">
+      <!-- Isometric analogous pigment layout: Moon Sapphire upper-right -> Amethyst bridge -> Candle Jade lower-mid (zero muddy overlap!) -->
+      <ellipse cx="1095" cy="130" rx="540" ry="265" fill="url(#moonSapphire)" transform="rotate(-10 1095 130)" />
+      <ellipse cx="1290" cy="310" rx="390" ry="220" fill="url(#moonSapphire)" opacity="0.72" transform="rotate(-6 1290 310)" />
+      <ellipse cx="945" cy="285" rx="370" ry="195" fill="url(#moonAmethyst)" opacity="0.88" transform="rotate(-12 945 285)" />
+      <ellipse cx="1210" cy="405" rx="355" ry="205" fill="url(#moonAmethyst)" opacity="0.74" transform="rotate(12 1210 405)" />
+      <ellipse cx="580" cy="235" rx="375" ry="195" fill="url(#candleJade)" transform="rotate(10 580 235)" />
+      <ellipse cx="765" cy="395" rx="360" ry="175" fill="url(#candleJade)" opacity="0.82" transform="rotate(-5 765 395)" />
+      <ellipse cx="860" cy="250" rx="350" ry="86" fill="url(#nightRift)" transform="rotate(-16 860 250)" />
+    </g>
+
+    <g class="ncaustic-a">
+      <ellipse cx="1030" cy="215" rx="460" ry="230" fill="url(#nBreathBlue)" />
+    </g>
+    <g class="ncaustic-b">
+      <ellipse cx="670" cy="335" rx="390" ry="190" fill="url(#nBreathCandle)" />
+    </g>
+    <g class="ncaustic-c">
+      <ellipse cx="870" cy="245" rx="330" ry="130" fill="url(#nCausticGlint)" transform="rotate(-12 870 245)" />
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#nVelvetGrain)" style="mix-blend-mode: soft-light; opacity: 0.66;" />
+</svg>
