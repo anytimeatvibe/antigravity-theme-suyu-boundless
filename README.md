@@ -16,8 +16,8 @@ git clone https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless.git 
 
 **Option 2 — Manual download**
 
-1. Download `suyu-boundless-v1.0.0.zip` from [Releases](https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless/releases).
-2. Unzip `suyu-boundless` into `~/.gemini/config/plugins/suyu-boundless`.
+1. Download the `v1.0.0` archive from [Releases](https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless/releases) (or click **Code → Download ZIP**).
+2. Unzip and move the folder to `~/.gemini/config/plugins/suyu-boundless`.
 
 Then open **Settings → Appearance → Preset** in Antigravity and select **SuYu Boundless · 素玉无界** (keep Contrast on **Default**).
 
