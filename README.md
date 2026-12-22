@@ -1,31 +1,31 @@
 # SuYu Boundless · 素玉无界
 
-A minimalist **60 : 30 : 10** eye-care theme for **Antigravity** — built for 10-hour daily focus, reading, and coding.
+A minimalist **60 : 30 : 10** eye-care theme for **Antigravity** — crafted for 10-hour daily focus, reading, and coding.
 
 专为每天长时间专注对话、阅读与编码打磨的极简护眼主题，昼夜双模自动配对，全程保持 **Default** 对比度即可获得最佳体验。
 
 ![SuYu Boundless Day and Night Preview](preview/01_hero.jpg)
 
-## Install · 安装
+## 30-Second Install · 30 秒极简安装
 
-**Option 1 — One-line clone (Recommended)**
+**Step 1 — Clone into Antigravity's plugins folder:**
 
 ```bash
 git clone https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless.git ~/.gemini/config/plugins/suyu-boundless
 ```
 
-**Option 2 — Manual download**
+*(No git? Download the `v1.0.0` ZIP from [Releases](https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless/releases) and move the unzipped folder to `~/.gemini/config/plugins/suyu-boundless`.)*
 
-1. Download the `v1.0.0` archive from [Releases](https://github.com/anytimeatvibe/antigravity-theme-suyu-boundless/releases) (or click **Code → Download ZIP**).
-2. Unzip and move the folder to `~/.gemini/config/plugins/suyu-boundless`.
-
-Then open **Settings → Appearance → Preset** in Antigravity and select **SuYu Boundless · 素玉无界** (keep Contrast on **Default**).
+**Step 2 — Enable & apply:**
+1. Open Antigravity → **Plugins** → confirm **SuYu Boundless · 素玉无界** is enabled.
+2. Go to **Settings → Appearance → Preset** and select **SuYu Boundless · 素玉无界**.
+3. Keep **Contrast** on **Default** for both Day and Night modes.
 
 ## Highlights · 设计亮点
 
 - **Zero Glare · 零眩光护眼** — No `#FFFFFF` white glare, no `#000000` black smear (`OLED RGB >= 13`, nocturnal short-wave blue `B <= 242`, balanced Day/Night WCAG AAA `~11.0:1`).
-- **Boundless Four-Plane Space · 真无界四层空间** — Soft-feathered mutton-fat jade Day (`#ECE6DA` / `#F6F2EA`) and cool moonlit ink × warm candlelit reading pool Night (`#161B22` / `#2B251E`), paired with a single-layer borderless floating composer.
-- **2.0× Velvet Tactility · 羊脂绒砂质感** — `27°` rotated isotropic lossless micro-grain that stays calm from afar and tactile up close (`1.62 MB` total plugin).
+- **Boundless Four-Plane Space · 真无界四层空间** — Soft-feathered Warm Jade Day (`#ECE6DA` / `#F6F2EA`) and cool moonlit ink × warm candlelit reading pool Night (`#161B22` / `#2B251E`), paired with a single-layer borderless floating composer.
+- **2.0× Velvet Tactility · 绒砂纸感** — `27°` rotated isotropic lossless micro-grain that stays calm from afar and tactile up close (`1.62 MB` total plugin).
 - **Swiss 3-Tier Syntax · 瑞士三阶代码排版** — Neutral-pewter operators liberate iris-cobalt keywords as clean `10%` beacons across all 18 Prism tokens.
 
 <details>
