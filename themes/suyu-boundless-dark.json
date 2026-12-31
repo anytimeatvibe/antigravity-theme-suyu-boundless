@@ -1,5 +1,5 @@
 {
-  // SuYu Boundless · 素玉无界 (v1.0) — Dark Mode (夜 · 冷月玄墨 × 暖烛羊脂)
+  // SuYu Boundless · 素玉无界 (v1.1) — Dark Mode (夜 · 冷月玄墨 × 暖烛羊脂)
   "id": "suyu-boundless-dark",
   "label": "SuYu Boundless · 素玉无界",
   "mode": "dark",
@@ -18,9 +18,9 @@
     "border": "#E8DEC807",
     "cardBorder": "#FFEED40C",
     "link": "#8EB4F0",
-    "success": "#8AC496",
+    "success": "#86C7A0",
     "warning": "#E6BF6A",
-    "error": "#E27D78",
+    "error": "#E68B82",
 
     // Strong contrast dual-track (OLED-safe sidebarStrong RGB >= 13)
     "sidebarStrong": "#0D0F14",
@@ -29,25 +29,25 @@
     "cardBorderStrong": "#F5EBD816"
   },
   "syntax": {
-    // Swiss 3-Tier Nocturnal Chroma Hierarchy (all 18 Prism tokens decoupled & B <= 242 short-wave safe)
-    "comment": "#938B7E",
-    "punctuation": "#837D74",
-    "property": "#D1BC9E",
-    "deleted": "#E27D78",
-    "inserted": "#97D4A3",
-    "tag": "#AB9CF2",
-    "constant": "#DF93B8",
-    "number": "#DF93B8",
-    "string": "#88C291",
-    "attrName": "#DEC092",
-    "builtin": "#B296DC",
+    // Flexoki Nocturnal Equal-Weight & CVD-Safe Hierarchy (18 Prism tokens, L span 0.060, B <= 240)
+    "comment": "#968E80",
+    "punctuation": "#807A70",
+    "property": "#B6C3D6",
+    "deleted": "#E68B82",
+    "inserted": "#74CCB0",
+    "tag": "#A99FF0",
+    "constant": "#E396A4",
+    "number": "#E396A4",
+    "string": "#88CCA5",
+    "attrName": "#D4B682",
+    "builtin": "#76C2C7",
     "operator": "#9EA6B5",
     "variable": "#D8D0C0",
-    "attrValue": "#88C291",
-    "keyword": "#7EA6F2",
-    "function": "#F0B074",
-    "className": "#C69CE6",
-    "regex": "#DE9AD6"
+    "attrValue": "#88CCA5",
+    "keyword": "#88AEF0",
+    "function": "#E8AC6E",
+    "className": "#C89AE0",
+    "regex": "#DF96BF"
   },
   "wallpapers": {
     "home": {

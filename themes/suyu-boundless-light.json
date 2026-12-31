@@ -1,5 +1,5 @@
 {
-  // SuYu Boundless · 素玉无界 (v1.0) — Light Mode (昼 · 素玉羊脂)
+  // SuYu Boundless · 素玉无界 (v1.1) — Light Mode (昼 · 素玉羊脂)
   "id": "suyu-boundless-light",
   "label": "SuYu Boundless · 素玉无界",
   "mode": "light",
@@ -18,9 +18,9 @@
     "border": "#3A302410",
     "cardBorder": "#4A3B280C",
     "link": "#1F54B0",
-    "success": "#296B3C",
+    "success": "#266940",
     "warning": "#8A5E08",
-    "error": "#B0322E",
+    "error": "#A5332E",
 
     // Strong contrast dual-track (zero pure-#FFFFFF glare)
     "sidebarStrong": "#DAD1C2",
@@ -29,25 +29,25 @@
     "cardBorderStrong": "#4A3B2818"
   },
   "syntax": {
-    // Swiss 3-Tier Editorial Chroma Hierarchy (all 18 Prism tokens decoupled)
-    "comment": "#70685B",
-    "punctuation": "#7E7568",
-    "property": "#58432E",
-    "deleted": "#B0322E",
-    "inserted": "#217540",
-    "tag": "#573D9C",
-    "constant": "#96345E",
-    "number": "#96345E",
-    "string": "#2D693E",
-    "attrName": "#824B18",
-    "builtin": "#5F4688",
-    "operator": "#545A66",
+    // Flexoki Ink-in-Paper Equal-Weight & CVD-Safe Hierarchy (18 Prism tokens, L span 0.049)
+    "comment": "#6F675A",
+    "punctuation": "#80776A",
+    "property": "#3E4A5C",
+    "deleted": "#A5332E",
+    "inserted": "#166D5B",
+    "tag": "#544496",
+    "constant": "#9C384E",
+    "number": "#9C384E",
+    "string": "#2A6B42",
+    "attrName": "#7E5116",
+    "builtin": "#19636E",
+    "operator": "#555B66",
     "variable": "#322D26",
-    "attrValue": "#2D693E",
-    "keyword": "#244EA8",
-    "function": "#A04008",
-    "className": "#743C94",
-    "regex": "#80408C"
+    "attrValue": "#2A6B42",
+    "keyword": "#254FA4",
+    "function": "#9C4410",
+    "className": "#7B3B8E",
+    "regex": "#8E3B6E"
   },
   "wallpapers": {
     "home": {

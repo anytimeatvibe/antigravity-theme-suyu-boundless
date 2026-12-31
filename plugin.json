@@ -1,8 +1,8 @@
 {
   "name": "suyu-boundless",
   "displayName": "SuYu Boundless · 素玉无界",
-  "description": "Minimalist 60:30:10 eye-care theme for Antigravity: sculpted warm jade Day (#ECE6DA) and moonlit-ink × candlelit-jade Night (#161B22), 2.0x isotropic velvet paper tactility, single-layer borderless elevation, Swiss 3-tier syntax with liberated iris-cobalt keywords, and breathing wet-watercolor Home.",
-  "version": "1.0.0",
+  "description": "Minimalist 60:30:10 eye-care theme for Antigravity: sculpted warm jade Day (#ECE6DA) and moonlit-ink × candlelit-jade Night (#161B22), Void-and-Cluster blue-noise paper tactility, single-layer borderless elevation, Flexoki-balanced CVD-safe syntax, and breathing wet-watercolor Home.",
+  "version": "1.1.0",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "预览 SuYu Boundless · 素玉无界 的昼夜双模与无框悬浮输入区",
